@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "path": "/", "title": "Shopfront — Products" },
+    { "path": "/product/:id", "title": "Product details" },
+    { "path": "/cart", "title": "Shopping cart" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "shopfront-ecommerce-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "npm@10.8.2",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.18.8",
+    "vite": "8.4.4"
+  },
+  "devDependencies": {
+    "jsdom": "25.0.1",
+    "vitest": "5.1.2"
+  }
+}
